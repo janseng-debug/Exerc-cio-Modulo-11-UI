@@ -1,0 +1,23 @@
+{
+  "name": "exerc-cio-modulo-11-ui",
+  "version": "1.0.0",
+  "description": "Exercício Módulo 11 UI",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/janseng-debug/Exerc-cio-Modulo-11-UI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/janseng-debug/Exerc-cio-Modulo-11-UI/issues"
+  },
+  "homepage": "https://github.com/janseng-debug/Exerc-cio-Modulo-11-UI#readme",
+  "dependencies": {
+    "cypress": "^15.14.2"
+  }
+}
