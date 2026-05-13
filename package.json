@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/janseng-debug/Exerc-cio-Modulo-11-UI#readme",
   "dependencies": {
-    "cypress": "^15.14.2"
+    "cypress": "^15.15.0"
   }
 }
